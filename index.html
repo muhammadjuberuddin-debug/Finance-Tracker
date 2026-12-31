@@ -12,10 +12,49 @@
         <header>
             <h1><span class="mark">₹</span> Finance Tracker</h1>
             <div class="week-nav">
-                <button>&larr;</button>
-                <button>&rarr;</button>
+                <button class="nav-btn" id="prevWeek">&larr;</button>
+                <div class="week-lable" id="weekLable">-</div>
+                <button class="nav-btn" id="nextWeek">&rarr;</button>
+                <button id="thisWeekBtn" hidden>This Week</button>
             </div>
         </header>
+
+        <section class="stats">
+            <div class="stat"><div class="k">This Week</div><div class="v" id="sWeek">₹0.00</div></div>
+            <div class="stat"><div class="k">Today</div><div class="v" id="sToday">₹0.00</div></div>
+            <div class="stat"><div class="k">Daily Average</div><div class="v" id="sAvg">₹0.00</div></div>
+            <div class="stat"><div class="k">Top Category</div><div class="v" id="sTop">-</div></div>
+        </section>
+
+        <section class="charts">
+            <div class="card">
+                <h2>Expenses by Category</h2>
+                <div class="donut-wrap">
+                    <div id="donut"></div>
+                    <div class="legend" id="legend"></div>
+                </div>
+            </div>
+            <div class="card bar-wrap">
+                <h2>Daily Expenses - This Week</h2>
+                <div id="barChart"></div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Add an expense</h2>
+            <form id="addForm" class="form-grid" autocomplete="off">
+                <input id="desc" placeholder="What did you spend on?" maxlength="40" required>
+                <input id="amount" type="number" step="0.01" min="0.01" placeholder="0.00" required>
+                <select id="category"></select>
+                <input id="date" type="date" required>
+                <button type="submit" class="submit">Add expense</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Transactions this week</h2>
+            <div id="list"></div>
+        </section>
     </div>
 <script src="script.js"></script>
 </body>
