@@ -1,0 +1,36 @@
+:root {
+    /* Backgrounds & surfaces */
+    --bg: #f4f6fa;
+    --surface: #fff;
+    --surface-hover: #eef2ff;
+    --surface-active: #e0e7ff;
+    --danger-bg: #fef2f2;
+
+    /* Text */
+    --text: #1f2937;
+    --text-strong: #111827;
+    --text-label: #374151;
+    --text-muted: #6b7280;
+    --text-subtle: #9ca3af;
+
+    /* Borders */
+    --border: #e5e7eb;
+    --border-light: #f3f4f6;
+    --border-input: #d1d5db;
+    --border-accent: #c7d2fe;
+    --border-accent-hover: #a5b4fc;
+    --danger-border: #fca5a5;
+
+    /* Brand & status accents */
+    --accent: #4f46e5;
+    --accent-hover: #4338ca;
+    --accent-soft: #a5b4fc;
+    --accent-ring: rgba(79, 70, 229, 0.12);
+    --danger: #dc2626;
+
+    /* Stat card top stripes */
+    --stat-1: #4f46e5;
+    --stat-2: #0ea5e9;
+    --stat-3: #10b981;
+    --stat-4: #f59e0b;
+}
