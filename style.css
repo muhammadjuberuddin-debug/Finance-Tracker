@@ -54,3 +54,84 @@ body {
     gap: 12px;
     flex-direction: column;
 }
+
+/* Header Section */
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;    
+}
+
+h1 {
+    color: var(--text-strong);
+    font-size: 20px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap:10px;
+    font-weight: 700;
+}
+
+h1 .mark {
+    color: #fff;
+    height: 30px;
+    width: 30px;
+    font-size: 20px;
+    border-radius: 8px;
+    font-weight: 700;
+    display: grid;
+    place-items: center;
+    background-color: var(--accent);
+}
+
+.week-nav {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.nav-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: 1px solid var(--border-input);
+    background-color: var(--surface);
+    color: var(--text-label);
+    display: grid;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    place-items: center;
+}
+.nav-btn:hover {
+    color: var(--accent);
+    background-color: var(--surface-hover);
+    border-color: var(--border-accent-hover);
+    transition: all 0.3s ease-in-out;
+}
+
+.week-label {
+    font-size: 14px;
+    min-width: 180px;
+    font-weight: 600;
+    text-align: center;
+    color: var(--text-label);
+}
+
+#thisWeekBtn {
+    color: var(--accent-hover);
+    background-color: var(--surface-hover);
+    border: 1px solid var(--border-accent);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 6px 12px;
+}
+#thisWeekBtn:hover {
+    background: var(--surface-active);
+    transition: all 0.3s ease-in-out;
+}
