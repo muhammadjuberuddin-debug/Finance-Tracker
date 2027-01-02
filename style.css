@@ -259,3 +259,43 @@ h1 .mark {
 .bar:hover { opacity: 0.75; }
 .empty-note { fill: var(--text-subtle); font-size: 14px; font-weight: 500; }
 
+/* Form Section */
+.form-grid {
+  display: grid;
+  grid-template-columns: 3fr 1fr 1fr 1.1fr auto;
+  gap: 10px;
+}
+
+input, select, button {
+  font-family: inherit;
+  font-size: 14px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-input);
+  background: var(--surface);
+  color: var(--text);
+  outline: none;
+}
+
+input::placeholder { color: var(--text-subtle); }
+input:focus, select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-ring);
+}
+
+.submit {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 0;
+  cursor: pointer;
+  font-weight: 600;
+  background: var(--accent);
+  color: #fff;
+  white-space: nowrap;
+}
+
+.submit:hover { background: var(--accent-hover); }
